@@ -64,12 +64,12 @@ flowchart LR
 <!-- HEADLINE-NUMBERS-START -->
 | | Count | Primary source |
 |---|---|---|
-| Drone platforms documented | **195** | GUR + CAR + IISS aggregation |
-| Foreign components catalogued | **8,326** | [GUR War & Sanctions](https://war-sanctions.gur.gov.ua/en/components) + NACP |
-| Manufacturers identified | **621** | cross-linked to OpenSanctions |
-| Countries of origin | **27** | weighted by component count |
+| Drone platforms documented | **204** | GUR + CAR + IISS aggregation |
+| Foreign components catalogued | **6,398** | [GUR War & Sanctions](https://war-sanctions.gur.gov.ua/en/components) + NACP |
+| Manufacturers identified | **69** | cross-linked to OpenSanctions |
+| Countries of origin | **0** | weighted by component count |
 | Strike incidents geo-tagged | **—** | ACLED + OSINT timeline (join-only, not redistributed) |
-| Last sync | **2026-06-13** | weekly GitHub Action cron |
+| Last sync | **2026-12-28** | weekly GitHub Action cron |
 <!-- HEADLINE-NUMBERS-END -->
 
 > **Sourcing rule (enforced by CI):** every component row carries a public `source_url`.
